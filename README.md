@@ -1,4 +1,4 @@
-![](title.png)
+![](Title.png)
 <p align="center">
   <a href="https://arxiv.org/abs/2606.25915">arXiv</a> •
   <a href="https://github.com/MICCAI2026-3819/FunPiQ/tree/main/Source_Code">Code</a> •
